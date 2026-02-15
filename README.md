@@ -1,2 +1,2 @@
 # gitproject-demo
-This was my learning od github 
+This was my learning of github 
